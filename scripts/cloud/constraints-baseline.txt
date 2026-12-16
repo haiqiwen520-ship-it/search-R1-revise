@@ -1,0 +1,14 @@
+# Transitive versions for the vLLM 0.8.5 inference environment.
+# Keep the older inference API stable and avoid resolving against newer APIs.
+fastapi==0.115.12
+starlette==0.46.2
+pydantic==2.11.4
+huggingface-hub==0.30.2
+tokenizers==0.21.1
+safetensors==0.5.3
+mistral-common==1.5.4
+gguf==0.13.0
+openai==1.78.1
+prometheus-fastapi-instrumentator==7.1.0
+protobuf==4.25.7
+googleapis-common-protos==1.70.0
